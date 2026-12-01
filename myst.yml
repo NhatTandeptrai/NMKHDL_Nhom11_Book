@@ -1,0 +1,29 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: b71f1e95-eb6b-4fd3-b9c2-8e86690f4f20
+  title: "NMKHDL — Nhóm 11"
+  description: "Báo cáo đồ án Nhập môn Khoa học Dữ liệu (Nhóm 11): Data Crawling, Hierarchical Parsing và Reference Matching trên dữ liệu arXiv."
+  github: https://github.com/KhoaTapCode2006/NMKHDL_Nhom11
+  toc:
+    - file: index.md
+    - title: "Milestone 1 — Data Crawling"
+      children:
+        - file: reports/m1_data_crawling.ipynb
+    - title: "Milestone 2 — Hierarchical Parsing & Standardization"
+      children:
+        - file: reports/m2_parsing_overview.ipynb
+        - file: reports/m2_multi_file_gathering.ipynb
+        - file: reports/m2_hierarchy_construction.ipynb
+        - file: reports/m2_hierarchy_normalizer.ipynb
+        - file: reports/m2_deduplication.ipynb
+        - file: reports/m2_benchmark_statistics.ipynb
+    - title: "Milestone 3 — Reference Matching Pipeline"
+      children:
+        - file: reports/m3_manual_labeling.ipynb
+        - file: reports/m3_feature_engineering_auto_labeling.ipynb
+        - file: reports/m3_modeling_evaluation.ipynb
+  exclude:
+    - README.md
+site:
+  template: book-theme
