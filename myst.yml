@@ -27,3 +27,4 @@ project:
     - README.md
 site:
   template: book-theme
+

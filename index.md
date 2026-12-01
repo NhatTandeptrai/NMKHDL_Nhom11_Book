@@ -41,3 +41,4 @@ Sử dụng thanh điều hướng bên trái để xem chi tiết từng báo c
 1. **Milestone 1 — Data Crawling:** Quy trình thu thập dữ liệu, kiểm định và thống kê.
 2. **Milestone 2 — Hierarchical Parsing & Standardization:** Tổng quan phân tích cú pháp, Multi-File Gathering, dựng cây phân cấp, chuẩn hóa, khử trùng lặp và benchmark hiệu năng.
 3. **Milestone 3 — Reference Matching Pipeline:** Gán nhãn thủ công, Auto-Labeling & Feature Engineering (24 đặc trưng / 6 nhóm), và Modeling, Evaluation & Error Analysis.
+
